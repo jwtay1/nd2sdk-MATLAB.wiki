@@ -28,7 +28,7 @@ addpath(p)
    - At time of writing (2020-03-13), **SDK v1.1.0.0** is available for 32-bit and 64-bit windows, and 64-bit Linux
 5. Extract the zip file to a temporary directory
 6. Navigate to the ``Nd2ReadSdkStatic 1.1.0.0\bin`` sub-directory. There should be a number of .DLL files in the directory.
-7. Copy the following to the files to the ``ext`` directory:
+7. Copy the following files to the ``ext`` directory:
    - Nd2ReadSdk.h   
    - nd2readsdk.dll
    - limfile.dll   
