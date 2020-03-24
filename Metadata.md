@@ -12,7 +12,7 @@ Specific images in the ND2 file are referred to using their _sequence index_, wh
 The file experiment structure contains the following fields:
 
 * ``count`` - Number of images
-* ``nestingLevel`` - Level of the loop (order)
+* ``nestingLevel`` - Level of the loop (order of coordinates)
 * ``parameters`` - Parameters of the loop (structure)
 * ``type`` - Type of acquisition
 
@@ -25,14 +25,14 @@ The following are known types:
 |  'ZStackLoop' |  Z-stack                |
 |  'NETimeLoop' |  Unknown                |
 
-## Tests
+## Examples
 
-On a file with the following metadata sequence:
-
-TimeLoop
-XYPos
-
-Coordinates of [10, 0] gives XY = 1, and T = 11;
+On a file with the following metadata nesting orders:
+```
+TimeLoop - 0
+XYPos - 1
+```
+coordinates of [10, 0] gives XY = 1, and T = 11;
 
 
 
