@@ -25,7 +25,14 @@ The following are known types:
 |  'ZStackLoop' |  Z-stack                |
 |  'NETimeLoop' |  Unknown                |
 
+## Tests
 
+On a file with the following metadata sequence:
+
+TimeLoop
+XYPos
+
+Coordinates of [10, 0] gives XY = 1, and T = 11;
 
 
 
