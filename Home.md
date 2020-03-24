@@ -37,7 +37,7 @@ addpath(p)
 ## Documentation
 
 * Read the [User Guide](user-guide)
-* Read the [Developer documentation](dev-docs)
+* Read the [Developer documentation](developer-documentation)
 
 ## Bugs and issues
 
