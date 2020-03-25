@@ -1,6 +1,15 @@
 # File metadata
 
-> **Note:** The contents on this page was determined through trial-and-error as currently official documentation on this topic seems to be sparse.
+> **Note:** This document only details the necessary information for ND2reader to work. For full information about all the metadata available, please consult the SDK documentation.
+
+There are three sets of metadata necessary for the ND2reader to work correctly:
+
+  * ``attributes``
+  * ``experiment``
+  * ``metadata``
+
+
+
 
 ## Translating coordinates to sequence index
 
