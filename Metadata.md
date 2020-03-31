@@ -85,4 +85,17 @@ One important setting here is in ``channels/microscope/volume/axesCalibration`` 
     * ``colorRGB`` RGB color to display the channel in
   * ``loops``
   * ``microscope`` containing microscope settings
-  * ``volume`` containing information about the position
+    * ``volume`` containing information about the position
+      * ``axesCalibrated`` - indicates if axes are calibrated
+      * ``axesCalibration`` - 3x1 vector with calibration values
+      * ``axesInterpretation`` - ``distance``: ``axesCalibration`` are in um/px
+      * ``bitsPerComponentInMemory``
+      * ``bitsPerComponentSignificant``
+      * ``cameraTransformationMatrix`` - maps camera space to stage space
+      * ``componentCount``
+      * ``componentDataType`
+      * ``componentMaxima``
+      * ``componentMinima``
+      * ``voxelCount`` - 3x1 vector indicated number of voxels
+
+**Note from SDK manual:** The whole object as well as all the member fields are optional.
