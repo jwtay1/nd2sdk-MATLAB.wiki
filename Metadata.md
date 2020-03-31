@@ -71,7 +71,9 @@ coordinates of [10, 0] gives XY = 1, and T = 11;
 
 ## File metadata
 
-This metadata seems to be mostly related to microscope settings. The data is split into two main fields.
+This metadata seems to be mostly related to microscope settings. The data is split into two main fields ``contents`` and ``channels``.
+
+One important setting here is in ``channels/microscope/volume/axesCalibration`` which is the calibrated um/px for the image. ``channels/microscope/volume/axesInterpretation`` should have a value of ``distance`` to indicate this.
 
 * ``contents``
   * ``channelCount`` - Number of channels across all frames
